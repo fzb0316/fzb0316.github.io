@@ -1,7 +1,7 @@
 ---
 title:          "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems"
 date:           2027-12-1 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "The Forty-First AAAI Conference on Artificial Intelligence"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
@@ -13,8 +13,8 @@ abstract: >-
 
 cover:          /assets/images/covers/aaai-romem.png
 authors:
-  - Yuanyuan Liu *
-  - "<b style='font-weight:900;color:#000;'>Zhenbo Fu *</b>"
+  - Yuanyuan Liu
+  - "<b style='font-weight:900;color:#000;'>Zhenbo Fu</b>"
   - Chaoyi Chen
   - Qiange Wang
   - Yanfeng Zhang
