@@ -2,7 +2,7 @@
 title:          "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems"
 date:           2027-12-1 00:01:00 +0800
 selected:       false
-pub:            "The Forty-First AAAI Conference on Artificial Intelligence"
+pub:            "The Forty-First AAAI Conference on Artificial Intelligence (AAAI)"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'

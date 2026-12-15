@@ -2,7 +2,7 @@
 title:          "EvoRAG: Making KG-based RAG Automatically Evolve through Feedback Backpropagation"
 date:           2027-5-15 00:01:00 +0800
 selected:       true
-pub:            "IEEE International Conference on Data Engineering"
+pub:            "IEEE International Conference on Data Engineering (ICDE)"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
